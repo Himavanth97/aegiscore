@@ -1,0 +1,27 @@
+# 🛡️ AegisCore Git Ignore
+# Exclude sensitive secrets and local database indices
+
+# Environment Variables and Credentials
+.env
+.env.local
+.env.*
+
+# Python compilation and execution caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Local data stores and indexes (ChromaDB)
+data/
+chroma_db/
+
+# Streamlit operational configurations
+.streamlit/
